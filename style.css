@@ -1,0 +1,54 @@
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.row {
+  overflow: hidden;
+  background-color: rgb(220, 245, 255);
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.block--left {
+  margin: 10px;
+  background-color: rgb(94, 108, 228);
+  width: 300px;
+  height: 100px;
+  float: left;
+}
+
+.block--right {
+  margin: 10px;
+  background-color: rgb(47, 215, 248);
+  width: 300px;
+  height: 100px;
+  float: right;
+}
+
+.block--left-lg {
+  margin: 10px;
+  background-color: rgb(94, 108, 228);
+  width: 300px;
+  height: 220px;
+  float: left;
+}
+
+.block--right-lg {
+  margin: 10px;
+  background-color: rgb(47, 215, 248);
+  width: 300px;
+  height: 220px;
+  float: right;
+}
+
+.block-group {
+  margin-left: 20px;
+  width: 300px;
+  float: right;
+}
+
+.block-wrap {
+  width: max-content;
+}
